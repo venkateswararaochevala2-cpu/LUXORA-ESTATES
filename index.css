@@ -1,0 +1,140 @@
+.video-card {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      object-fit: cover;
+      z-index: -1; 
+}
+.bg-card{
+  text-align: center;
+  padding-top: 250px;
+}
+.heading{
+   color: white;
+   font-family: "Gothic";
+   font-size: 50px;
+   font-weight: bold;
+  }
+.para{
+  color: white;
+  font-family: "Lora";
+  font-size: 20px;
+}
+.button{
+  border-width: 2px;
+  font-size: 15px;
+  font-family: "Poppins";
+}
+.hyd-card{
+    background-color: white;
+    background-image: url("img.jpg");
+    background-size: cover;
+    margin: auto;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+.card-heading{
+    font-family: "sans-serif";
+    padding: 20px;
+    font-weight: bold;
+    font-size: 35px;
+}
+.hyd-button1{
+    padding: 15px;
+    width: 200px;
+    margin: 10px;
+    margin-right: 20px;
+}
+.hyd-button2{
+
+    padding: 15px;
+    width: 200px;
+    margin: 10px;
+    margin-right: 20px;
+}
+.container{
+  margin-top: 60px;
+  
+}
+.main-card-container{
+  margin-top: 50px;
+}
+.courosel-card{
+    margin: 20px;
+}
+.image{
+    height: 300px;
+}
+.heading-part{
+    font-family: "Gill Sans", sans-serif;
+    font-weight: bold;
+}
+.imagetext{
+    font-family:serif;
+}
+.details-card-h{
+    font-family: "Arial";
+    font-weight: bold;
+}
+.details-card-p{
+    font-family: "Times New Roman"; 
+}
+.about-container {
+    width: 80%;                  
+    margin: auto;                
+    background-color: #ffffff;   
+    padding: 30px;               
+    border-radius: 10px;       
+    border: 1px solid #c4c2c2;      
+}
+.about-container h2 {
+    font-size: 34px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #222;
+    font-family: "monospace";
+}
+.about,
+.bookings {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, .04);
+}
+
+.about p {
+    margin: 8px 0 0;
+    color: #374151;
+}
+
+form {
+    display: grid;
+    gap: 12px;
+}
+
+.form-row {
+    display: grid;
+    gap: 6px;
+}
+
+input,
+select{
+    padding: 10px;
+    border-radius: 8px;
+    border: 1.5px solid #e5e7eb;
+    font-size: 14px;
+}
+
+.Request-button{
+  background-color: lightgreen;
+  color: cornsilk;
+  width: 40%;
+}
+#bookings{
+  width: 50%;
+  margin: auto;
+} 
